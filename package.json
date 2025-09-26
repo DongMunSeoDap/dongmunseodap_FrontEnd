@@ -1,0 +1,52 @@
+{
+  "name": "dongmunseodap_frontend",
+  "version": "1.0.0",
+  "description": "Custom color palette with lime, green, and neutral colors",
+  "main": "dist/colors.js",
+  "style": "dist/colors.css",
+  "files": [
+    "dist/",
+    "src/"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "npm run build:colors",
+    "build:colors": "node scripts/build-colors.js"
+  },
+  "keywords": [
+    "colors",
+    "palette",
+    "design-system",
+    "css"
+  ],
+  "peerDependencies": {
+    "react": ">=16.0.0"
+  },
+  "directories": {
+    "doc": "docs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DongMunSeoDap/dongmunseodap_FrontEnd.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/DongMunSeoDap/dongmunseodap_FrontEnd/issues"
+  },
+  "homepage": "https://github.com/DongMunSeoDap/dongmunseodap_FrontEnd#readme",
+  "devDependencies": {
+    "@rollup/plugin-babel": "^6.0.4",
+    "@rollup/plugin-node-resolve": "^16.0.1",
+    "@types/react": "^19.1.13",
+    "@vitejs/plugin-react": "^5.0.3",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "rollup": "^4.52.2",
+    "sass": "^1.93.2",
+    "vite": "^7.1.7"
+  }
+}

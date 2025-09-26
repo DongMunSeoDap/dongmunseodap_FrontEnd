@@ -1,0 +1,37 @@
+:root {
+  /* Lime Colors */
+  --lime-50: #F7FFE7;
+  --lime-100: #ECFCCA;
+  --lime-200: #D8F999;
+  --lime-300: #BBF451;
+  --lime-400: #9AE600;
+  --lime-500: #7CCF00;
+  --lime-600: #5EA500;
+  --lime-700: #497D00;
+  --lime-800: #3C6300;
+  --lime-900: #35530E;
+
+  /* Green Colors */
+  --green-50: #F0FDF4;
+  --green-100: #DCFCE7;
+  --green-200: #B9F8CF;
+  --green-300: #7BF1A8;
+  --green-400: #05DF72;
+  --green-500: #00C950;
+  --green-600: #00A63E;
+  --green-700: #008236;
+  --green-800: #016630;
+  --green-900: #0D542B;
+
+  /* Neutral Colors */
+  --neutral-50: #FAFAFA;
+  --neutral-100: #F5F5F5;
+  --neutral-200: #E5E5E5;
+  --neutral-300: #D4D4D4;
+  --neutral-400: #A1A1A1;
+  --neutral-500: #737373;
+  --neutral-600: #525252;
+  --neutral-700: #404040;
+  --neutral-800: #262626;
+  --neutral-900: #171717;
+}
